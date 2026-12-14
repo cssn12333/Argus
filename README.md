@@ -1,3 +1,5 @@
+> **雷神 aibook 15 定制版** · 基于 [Ray-lea/Argus](https://github.com/Ray-lea/Argus) 增加双风扇实测与目标转速、四路 EC 温度和调度状态。请先看[适用机型与启动方法](integrations/aibook/README.md)。下方上游安装包不含这项改动。
+
 <div align="center">
 
 <img src="resources/logo.svg" width="112" height="112" alt="Argus 标志">
