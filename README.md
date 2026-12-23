@@ -1,4 +1,6 @@
-> **雷神 aibook 15 定制版** · 基于 [Ray-lea/Argus](https://github.com/Ray-lea/Argus) 增加双风扇实测与目标转速、四路 EC 温度和调度状态。请先看[适用机型与启动方法](integrations/aibook/README.md)。下方上游安装包不含这项改动。
+> **雷神 aibook 15 定制版** · [修改记录](integrations/aibook/CHANGES.md) · [0.9.1 修复版源码](https://github.com/cssn12333/Argus/tree/3a290804d32e3fb2021bfe92be719449f46095bb) · [采集与启动说明](https://github.com/cssn12333/Argus/blob/3a290804d32e3fb2021bfe92be719449f46095bb/integrations/aibook/README.md)
+>
+> 本仓库的 `main` 保留 0.8.0 初版。需要双风扇转速、四路 EC 温度及后续修复时，请使用 `feat/aibook-ec` 分支的程序和采集脚本。下方的上游安装包不含该定制功能。
 
 <div align="center">
 
